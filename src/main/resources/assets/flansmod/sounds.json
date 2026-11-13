@@ -1,0 +1,346 @@
+{
+	"emptyclick": {
+		"category" : "player",
+		"sounds" : [ "flansmod:emptyclick" ]
+		
+	},
+	"Defeat": {
+		"category" : "player",
+		"sounds" : [ "flansmod:Defeat" ]
+		
+	},
+	"CapturePoint_Lost" : {
+		"category" : "player",
+		"sounds" : [
+			"flansmod:flag/CapturePoint_Lost"
+		]
+	},
+	"CapturePoint_Taken" : {
+		"category" : "player",
+		"sounds" : [
+			"flansmod:flag/CapturePoint_Taken"
+		]
+	},
+	"Draw": {
+		"category" : "player",
+		"sounds" : [ "flansmod:Draw" ]
+		
+	},
+	"Victory": {
+		"category" : "player",
+		"sounds" : [ "flansmod:Victory" ]
+		
+	},
+	"killSound": {
+		"category" : "player",
+		"sounds" : [ "flansmod:killSound" ]
+		
+	},
+	"killStreak2": {
+		"category" : "player",
+		"sounds" : [ "flansmod:killStreak2" ]
+		
+	},
+	"killStreak3": {
+		"category" : "player",
+		"sounds" : [ "flansmod:killStreak3" ]
+		
+	},
+	"killStreak4": {
+		"category" : "player",
+		"sounds" : [ "flansmod:killStreak4" ]
+		
+	},
+	"killStreak5": {
+		"category" : "player",
+		"sounds" : [ "flansmod:killStreak5" ]
+		
+	},
+	"killStreak6": {
+		"category" : "player",
+		"sounds" : [ "flansmod:killStreak6" ]
+		
+	},
+	"killStreak7": {
+		"category" : "player",
+		"sounds" : [ "flansmod:killStreak7" ]
+		
+	},
+	"killStreak8": {
+		"category" : "player",
+		"sounds" : [ "flansmod:killStreak8" ]
+		
+	},
+	"killStreak9": {
+		"category" : "player",
+		"sounds" : [ "flansmod:killStreak9" ]
+		
+	},
+	"killStreak10": {
+		"category" : "player",
+		"sounds" : [ "flansmod:killStreak10" ]
+		
+	},
+	"Evolve": {
+		"category" : "player",
+		"sounds" : [ "flansmod:Evolve" ]
+		
+	},
+	"death1": {
+		"category" : "player",
+		"sounds" : [ "flansmod:death1" ]
+		
+	},
+	"death2": {
+		"category" : "player",
+		"sounds" : [ "flansmod:death2" ]
+		
+	},
+	"death3": {
+		"category" : "player",
+		"sounds" : [ "flansmod:death3" ]
+		
+	},
+	"death4": {
+		"category" : "player",
+		"sounds" : [ "flansmod:death4" ]
+		
+	},
+	"death5": {
+		"category" : "player",
+		"sounds" : [ "flansmod:death5" ]
+		
+	},
+	"death6": {
+		"category" : "player",
+		"sounds" : [ "flansmod:death6" ]
+		
+	},
+	"death7": {
+		"category" : "player",
+		"sounds" : [ "flansmod:death7" ]
+		
+	},
+	"death8": {
+		"category" : "player",
+		"sounds" : [ "flansmod:death8" ]
+		
+	},
+	"death9": {
+		"category" : "player",
+		"sounds" : [ "flansmod:death9" ]
+		
+	},
+	"death10": {
+		"category" : "player",
+		"sounds" : [ "flansmod:death10" ]
+		
+	},
+	"deathOverkill": {
+		"category" : "player",
+		"sounds" : [ "flansmod:deathOverkill" ]
+		
+	},
+	"deathOverkillLong": {
+		"category" : "player",
+		"sounds" : [ "flansmod:deathOverkillLong" ]
+		
+	},
+	"deathOverkillTom": {
+		"category" : "player",
+		"sounds" : [ "flansmod:deathOverkillTom" ]
+		
+	},
+	"equip": {
+		"category" : "player",
+		"sounds" : [
+			"flansmod:equip/equip1",
+			"flansmod:equip/equip2",
+			"flansmod:equip/equip3",
+			"flansmod:equip/equip4",
+			"flansmod:equip/equip5"
+		]
+	},
+	"UI_Flag_Capturing": {
+		"category" : "player",
+		"sounds" : [
+			"flansmod:flag/UI_Flag_Capturing1",
+			"flansmod:flag/UI_Flag_Capturing2",
+			"flansmod:flag/UI_Flag_Capturing3"
+		]
+	},
+	"UI_Flag_Capturing_Start": {
+		"category" : "player",
+		"sounds" : [ "flansmod:flag/UI_Flag_Capturing_Start" ]
+		
+	},
+	"UI_Flag_Capturing_Stopped": {
+		"category" : "player",
+		"sounds" : [ "flansmod:flag/UI_Flag_Capturing_Stopped" ]
+		
+	},
+	"UI_Flag_Interact_In": {
+		"category" : "player",
+		"sounds" : [ "flansmod:flag/UI_Flag_Interact_In" ]
+		
+	},
+	"UI_Flag_Interact_Out": {
+		"category" : "player",
+		"sounds" : [ "flansmod:flag/UI_Flag_Interact_Out" ]
+		
+	},
+	"UI_Flag_Contested_Stopped": {
+		"category" : "player",
+		"sounds" : [ "flansmod:flag/UI_Flag_Contested_Stopped" ]
+		
+	},
+	"UI_Flag_Contested_Losing": {
+		"category" : "player",
+		"sounds" : [ "flansmod:flag/UI_Flag_Contested_Losing" ]
+		
+	},
+	"vassileus": {
+		"category" : "player",
+		"sounds" : [ "flansmod:vassileus" ]
+		
+	},
+	"walter": {
+		"category" : "player",
+		"sounds" : [
+			"flansmod:walter",
+			"flansmod:walteralone2",
+			"flansmod:walterpain3",
+			"flansmod:walterpain4"
+		]
+	},
+	"LevelUp": {
+		"category" : "player",
+		"sounds" : [ "flansmod:LevelUp" ]
+		
+	},
+	"elephantDying": {
+		"category" : "player",
+		"sounds" : [ "flansmod:elephantDying" ]
+		
+	},
+	"elephant": {
+		"category" : "player",
+		"sounds" : [ "flansmod:elephant" ]
+		
+	},
+	"overheatSound": {
+		"category" : "player",
+		"sounds" : [ "flansmod:overheatSound" ]
+		
+	},
+	"elephant2": {
+		"category" : "player",
+		"sounds" : [ "flansmod:elephant2" ]
+		
+	},
+	"Impact_Dirt": {
+		"category": "block",
+		"sounds": [
+			"flansmod:Impact_Dirt1", 
+			"flansmod:Impact_Dirt2", 
+			"flansmod:Impact_Dirt3", 
+			"flansmod:Impact_Dirt4"
+		]
+	},
+	"Impact_Metal": {
+		"category": "block",
+		"sounds": [
+			"flansmod:Impact_Metal1", 
+			"flansmod:Impact_Metal2", 
+			"flansmod:Impact_Metal3", 
+			"flansmod:Impact_Metal4", 
+			"flansmod:Impact_Metal5"
+		]
+	},
+	"Impact_Bricks": {
+		"category": "block",
+		"sounds": [
+			"flansmod:Impact_Bricks1", 
+			"flansmod:Impact_Bricks2", 
+			"flansmod:Impact_Bricks3", 
+			"flansmod:Impact_Bricks4", 
+			"flansmod:Impact_Bricks5"
+		]
+	},
+	"Impact_Glass": {
+		"category": "block",
+		"sounds": [
+			"flansmod:Impact_Glass1", 
+			"flansmod:Impact_Glass2", 
+			"flansmod:Impact_Glass3"
+		]
+	},
+	"Impact_Rock": {
+		"category": "block",
+		"sounds": [
+			"flansmod:Impact_Rock1", 
+			"flansmod:Impact_Rock2", 
+			"flansmod:Impact_Rock3", 
+			"flansmod:Impact_Rock4"
+		]
+	},
+	"Impact_Wood": {
+		"category": "block",
+		"sounds": [
+			"flansmod:Impact_Wood1", 
+			"flansmod:Impact_Wood2", 
+			"flansmod:Impact_Wood3", 
+			"flansmod:Impact_Wood4", 
+			"flansmod:Impact_Wood5"
+		]
+	},
+	"woodHit": {
+		"category" : "player",
+		"sounds" : [ "flansmod:woodHit" ]
+		
+	},
+	"woodBreak": {
+		"category" : "player",
+		"sounds" : [ "flansmod:woodBreak" ]
+	},
+	"Crash": {
+		"category" : "player",
+		"sounds" : [ "flansmod:Crash" ]
+		
+	},
+		"elephantAttack": {
+		"category" : "player",
+		"sounds" : [ "flansmod:elephantAttack" ]
+		
+	},
+	"Repair": {
+		"category" : "player",
+		"sounds" : [ "flansmod:Repair" ]
+		
+	},
+	"AnalogComputerSound": {
+		"category" : "player",
+		"sounds" : [ "flansmod:AnalogComputerSound" ]
+		
+	},
+	"sonicBoom": {
+		"category" : "player",
+		"sounds" : [ "flansmod:sonicBoom" ]
+		
+	},
+		"tankSight": {
+		"category" : "player",
+		"sounds" : [ "flansmod:tankSight" ]
+		
+	},
+	"elephantHurt": {
+		"category" : "player",
+		"sounds" : [ "flansmod:elephantHurt" ]
+		
+	},
+	"elephantRage": {
+		"category" : "player",
+		"sounds" : [ "flansmod:elephantRage" ]
+		
+	}
+}
