@@ -51,17 +51,20 @@ public class TapArmorModel extends HumanoidModel<LivingEntity> {
 
         if (singleArmOnly) {
             if (this.leftArm.visible) {
-                renderPart(poseStack, buffer, mesh.parts[TapMesh.PART_LEFT_ARM], this.leftArm, packedLight, packedOverlay, fr, fg, fb, a);
+                renderPart(poseStack, buffer, mesh.parts[TapMesh.PART_LEFT_ARM], this.leftArm, packedLight, packedOverlay, fr, fg, fb, a, true);
             } else {
-                renderPart(poseStack, buffer, mesh.parts[TapMesh.PART_RIGHT_ARM], this.rightArm, packedLight, packedOverlay, fr, fg, fb, a);
+                renderPart(poseStack, buffer, mesh.parts[TapMesh.PART_RIGHT_ARM], this.rightArm, packedLight, packedOverlay, fr, fg, fb, a, true);
             }
         } else {
-            renderPart(poseStack, buffer, mesh.parts[TapMesh.PART_HEAD], this.head, packedLight, packedOverlay, fr, fg, fb, a);
-            renderPart(poseStack, buffer, mesh.parts[TapMesh.PART_BODY], this.body, packedLight, packedOverlay, fr, fg, fb, a);
-            renderPart(poseStack, buffer, mesh.parts[TapMesh.PART_LEFT_ARM], this.leftArm, packedLight, packedOverlay, fr, fg, fb, a);
-            renderPart(poseStack, buffer, mesh.parts[TapMesh.PART_RIGHT_ARM], this.rightArm, packedLight, packedOverlay, fr, fg, fb, a);
-            renderPart(poseStack, buffer, mesh.parts[TapMesh.PART_LEFT_LEG], this.leftLeg, packedLight, packedOverlay, fr, fg, fb, a);
-            renderPart(poseStack, buffer, mesh.parts[TapMesh.PART_RIGHT_LEG], this.rightLeg, packedLight, packedOverlay, fr, fg, fb, a);
+            // Full uniform meshes pack torso, arms, legs & boots together on CHEST/LEGS slots.
+            // Ignore HumanoidArmorLayer slot-visibility flags on head/body/legs so pants & shoes
+            // never disappear, while still respecting leftArm/rightArm visibility so FPP sleeves hide.
+            renderPart(poseStack, buffer, mesh.parts[TapMesh.PART_HEAD], this.head, packedLight, packedOverlay, fr, fg, fb, a, false);
+            renderPart(poseStack, buffer, mesh.parts[TapMesh.PART_BODY], this.body, packedLight, packedOverlay, fr, fg, fb, a, false);
+            renderPart(poseStack, buffer, mesh.parts[TapMesh.PART_LEFT_ARM], this.leftArm, packedLight, packedOverlay, fr, fg, fb, a, true);
+            renderPart(poseStack, buffer, mesh.parts[TapMesh.PART_RIGHT_ARM], this.rightArm, packedLight, packedOverlay, fr, fg, fb, a, true);
+            renderPart(poseStack, buffer, mesh.parts[TapMesh.PART_LEFT_LEG], this.leftLeg, packedLight, packedOverlay, fr, fg, fb, a, false);
+            renderPart(poseStack, buffer, mesh.parts[TapMesh.PART_RIGHT_LEG], this.rightLeg, packedLight, packedOverlay, fr, fg, fb, a, false);
 
             if (!mesh.parts[TapMesh.PART_SKIRT_FRONT].isEmpty()) {
                 renderSkirt(poseStack, buffer, mesh.parts[TapMesh.PART_SKIRT_FRONT],
@@ -77,8 +80,8 @@ public class TapArmorModel extends HumanoidModel<LivingEntity> {
     }
 
     private void renderPart(PoseStack poseStack, VertexConsumer buffer, List<TapMesh.Quad> quads, ModelPart part,
-                            int packedLight, int packedOverlay, float r, float g, float b, float a) {
-        if (!part.visible || quads.isEmpty()) return;
+                            int packedLight, int packedOverlay, float r, float g, float b, float a, boolean respectVisibility) {
+        if ((respectVisibility && !part.visible) || quads.isEmpty()) return;
         poseStack.pushPose();
         poseStack.translate(part.x / 16.0F / modelScale, part.y / 16.0F / modelScale, part.z / 16.0F / modelScale);
         if (part.zRot != 0.0F) poseStack.mulPose(Axis.ZP.rotation(part.zRot));
