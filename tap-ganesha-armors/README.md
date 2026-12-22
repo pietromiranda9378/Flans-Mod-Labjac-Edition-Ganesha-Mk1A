@@ -15,3 +15,5 @@ Mod de uniformes militares, coletes táticos e capacetes do modpack **SteelPact*
 ## Instalação
 
 Já vem **embutido** no `steelpact-tacz-sbw-tweaks-1.2.0.jar` (não precisa baixar separadamente para jogar no SteelPact).
+
+> **Dependência obrigatória (cliente):** [**Accelerated Rendering**](https://github.com/Argon4W/AcceleratedRendering) (`1.0.18-1.20.1-alpha`, requer **Forge `47.3.19+`**) — obrigatório em todos os mods do ecossistema **SteelPact**.
